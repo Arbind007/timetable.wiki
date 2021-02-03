@@ -2,7 +2,7 @@
 ## Endpoint :- /stulogin
 ### Type : POST
 ### Params :
-* email: username for login * 
+* email: username for login  
 * password : password for the username   
 * Response:
 * status : returns Success if login is successfully else Failure
