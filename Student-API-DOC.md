@@ -3,7 +3,8 @@
 ### Type : POST
 ### Params :
 * email: username for login * 
-* password : password for the username (for now it is sigmoidstar) * Response:
+* password : password for the username   
+* Response:
 * status : returns Success if login is successfully else Failure
 ### Sample Reqs :
 {"user":"arbind","password":"arbind123"}
