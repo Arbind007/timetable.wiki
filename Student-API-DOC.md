@@ -7,7 +7,6 @@
 * Response:
 * status : returns Success if login is successfully else Failure
 ### Sample Reqs :
-{"name":"arbind","password":"arbind123"}
 ### Sample Response :
 {"status": "Success"}
 
