@@ -19,6 +19,19 @@
 * Response:
 * status : returns Success if login is successfully else Failure
 ### Sample Reqs :
-{"name":"arbind","email":"almbbsr456@gmail.com","password":"arbind123","code":1578PC}
+
 ### Sample Response :
-{"status": "Success"}
+[
+  {
+    "_id": "61de4ceb1d6f1712b268243e",
+    "sensor_reading": "30",
+    "date": "Wed Jan 12 2022 09:07:15",
+    "__v": 0
+  },
+  {
+    "_id": "61de4ce51d6f1712b268243c",
+    "sensor_reading": "42.2",
+    "date": "Wed Jan 12 2022 09:07:09",
+    "__v": 0
+  }
+]
